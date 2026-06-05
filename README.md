@@ -34,8 +34,7 @@
 ### 📊 GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AHEAVI&show_icons=true&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AHEAVI&layout=compact&hide_border=true" height="160" />
+  <img src="https://komarev.com/ghpvc/?username=AHEAVI&style=flat-square&color=blue" alt="Просмотры профиля" />
 </p>
 
 ---
